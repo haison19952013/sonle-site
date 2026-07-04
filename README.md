@@ -13,10 +13,9 @@ This repository showcases hands-on data science and analytics projects across ma
 
 | Project | Focus | Tools | Outcome |
 |---|---|---|---|
-| [Titanic Survival Prediction](./Titanic%20Survival%20Prediction) | End-to-end classification and model interpretation | Python, scikit-learn, SHAP | Reached about 78% test accuracy and ranked in the top 23% on Kaggle |
-| [Stock Volatility Forecasting In Vietnam](./Stock%20Volatility%20Forecasting%20In%20Vietnam) | ETL, time-series forecasting, and API development | Python, Pandas, SQLite, GARCH, FastAPI | Built a workflow that collects market data, trains a forecasting model, and serves predictions |
 | [Data Engineering Journey](./Data%20Engineering%20Journey) | Data engineering portfolio spanning ETL, streaming, analytics engineering, and cloud workflows | Python, SQL, Bash, Kafka, Spark, PostgreSQL, MongoDB, Airflow, dbt | Demonstrates progression from core data skills to end-to-end pipeline design across multiple production-style projects |
-| [AB Testing Advertising Campaign](./AB%20Testing%20Advertising%20Campaign) | Experiment analysis and statistical testing | Python, visualization, t-test, permutation test | Evaluated whether a test campaign outperformed a control campaign and identified no significant difference |
+| [IBM RAG and Agentic AI Capstone Project](./IBM%20RAG%20and%20Agentic%20AI%20Capstone%20Project) | Retrieval-augmented generation and agentic AI workflows in a production-oriented capstone | Python, LLMs, RAG pipeline design, agent frameworks | Delivers a modern AI portfolio project focused on enterprise-style knowledge retrieval and agent orchestration |
+| [Stock Volatility Forecasting In Vietnam](./Stock%20Volatility%20Forecasting%20In%20Vietnam) | ETL, time-series forecasting, and API development | Python, Pandas, SQLite, GARCH, FastAPI | Built a workflow that collects market data, trains a forecasting model, and serves predictions |
 | [Digital Rights Management](./Digital%20Rights%20Management) | BI reporting and usage tracking | SQL, MySQL, Power BI / BI dashboarding | Built reporting to monitor DRM key usage and support forecasting and budgeting |
 
 ## Project categories
@@ -43,12 +42,12 @@ This repository showcases hands-on data science and analytics projects across ma
 
 ## Repository structure
 
-- `Titanic Survival Prediction/` — classification project based on the Titanic dataset
-- `Stock Volatility Forecasting In Vietnam/` — volatility forecasting workflow and supporting Python modules
 - `Data Engineering Journey/` — featured overview of a separate repository focused on ETL, streaming, analytics engineering, and cloud data pipelines
+- `IBM RAG and Agentic AI Capstone Project/` — featured overview of an IBM capstone project repository focused on RAG and agentic AI system design
+- `Stock Volatility Forecasting In Vietnam/` — volatility forecasting workflow and supporting Python modules
 - `AB Testing Advertising Campaign/` — experiment analysis notebook and documentation
 - `Digital Rights Management/` — BI dashboard assets and supporting project files
-- `Fraud Detection/`, `Recipe_Site_Traffic_Prediction/`, `Shop_the_Look_Recommender/` and more — additional portfolio work in progress or under expansion
+- `Titanic Survival Prediction/`, `Fraud Detection/`, `Recipe_Site_Traffic_Prediction/`, `Shop_the_Look_Recommender/` and more — additional foundational and exploratory portfolio work
 
 ## Core tools used across projects
 
