@@ -6,4 +6,4 @@ collection: portfolio
 
 A minimal Discord bot with step-by-step setup instructions.
 
-[View the project](https://github.com/haison19952013/portfolio/tree/master/discord-bot-sample)
+[View the project](https://github.com/haison19952013/sonle-site/tree/master/discord-bot-sample)

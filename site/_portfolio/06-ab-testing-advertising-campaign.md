@@ -6,4 +6,4 @@ collection: portfolio
 
 Descriptive and diagnostic analysis plus hypothesis testing of a control campaign against a test campaign.
 
-[View the project](https://github.com/haison19952013/portfolio/tree/master/ab-testing-advertising-campaign)
+[View the project](https://github.com/haison19952013/sonle-site/tree/master/ab-testing-advertising-campaign)

@@ -6,4 +6,4 @@ collection: portfolio
 
 A Discord bot that retrieves job listings from itviec.com and serves them to users based on their preferences.
 
-[View the project](https://github.com/haison19952013/portfolio/tree/master/discord-bot-job-scraping)
+[View the project](https://github.com/haison19952013/sonle-site/tree/master/discord-bot-job-scraping)

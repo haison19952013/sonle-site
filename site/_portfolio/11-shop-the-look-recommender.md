@@ -6,4 +6,4 @@ collection: portfolio
 
 A recommender system experiment. Work in progress.
 
-[View the project](https://github.com/haison19952013/portfolio/tree/master/shop-the-look-recommender)
+[View the project](https://github.com/haison19952013/sonle-site/tree/master/shop-the-look-recommender)

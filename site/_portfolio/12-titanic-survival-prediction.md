@@ -6,4 +6,4 @@ collection: portfolio
 
 Exploratory analysis and a predictive model for the Kaggle Titanic competition.
 
-[View the project](https://github.com/haison19952013/portfolio/tree/master/titanic-survival-prediction)
+[View the project](https://github.com/haison19952013/sonle-site/tree/master/titanic-survival-prediction)

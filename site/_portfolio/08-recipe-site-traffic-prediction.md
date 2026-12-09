@@ -6,4 +6,4 @@ collection: portfolio
 
 A certification practical exam: data validation, exploratory analysis, a baseline and a comparison model, a business metric and recommendations.
 
-[View the project](https://github.com/haison19952013/portfolio/tree/master/recipe-site-traffic-prediction)
+[View the project](https://github.com/haison19952013/sonle-site/tree/master/recipe-site-traffic-prediction)

@@ -6,4 +6,4 @@ collection: portfolio
 
 A reporting project that tracks DRM key usage from fact and dimension tables, to support forecasting and budgeting.
 
-[View the project](https://github.com/haison19952013/portfolio/tree/master/digital-rights-management)
+[View the project](https://github.com/haison19952013/sonle-site/tree/master/digital-rights-management)

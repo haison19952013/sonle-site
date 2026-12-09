@@ -14,8 +14,8 @@ title_separator          : "-"
 name                     : &name "Son Hai Le"
 description              : &description "Son Hai Le: machine learning and agentic AI engineer. Resume, featured projects and side projects."
 url                      : https://haison19952013.github.io
-baseurl                  : "/portfolio"
-repository               : "haison19952013/portfolio"
+baseurl                  : "/sonle-site"
+repository               : "haison19952013/sonle-site"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.

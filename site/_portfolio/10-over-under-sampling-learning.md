@@ -6,4 +6,4 @@ collection: portfolio
 
 Notes and notebooks on handling imbalanced classes, covering random oversampling and SMOTE.
 
-[View the project](https://github.com/haison19952013/portfolio/tree/master/over-under-sampling-learning)
+[View the project](https://github.com/haison19952013/sonle-site/tree/master/over-under-sampling-learning)
