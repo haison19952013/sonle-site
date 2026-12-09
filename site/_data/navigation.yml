@@ -1,0 +1,7 @@
+# The order of the links in the header of the website.
+main:
+  - title: "Portfolio"
+    url: /portfolio/
+
+  - title: "CV"
+    url: /cv/
