@@ -1,73 +1,76 @@
-# Son Le's Data Science Portfolio
+# Data & AI Lab
 
-This repository showcases hands-on data science and analytics projects across machine learning, experimentation, forecasting, business intelligence, and applied Python.
+A collection of side projects where I explore data science, machine learning, data engineering, and AI agents. Some are polished tools, some are experiments, and all of them are things I built because I was curious.
 
-## Why this portfolio stands out
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![License](https://img.shields.io/badge/License-GPLv3-blue)
 
-- End-to-end project work: data extraction, cleaning, modeling, evaluation, and communication
-- Business-focused problem solving across product, finance, and operations use cases
-- Experience with both notebooks and deployable Python applications
-- Evidence of practical delivery: dashboards, APIs, forecasting workflows, and Kaggle results
+## Contents
 
-## Featured projects
+- [Currently exploring: AI and agents](#currently-exploring-ai-and-agents)
+- [Data engineering](#data-engineering)
+- [Forecasting and data products](#forecasting-and-data-products)
+- [Analytics and experimentation](#analytics-and-experimentation)
+- [Machine learning](#machine-learning)
+- [Bots and automation](#bots-and-automation)
+- [Notes on this repo](#notes-on-this-repo)
 
-| Project | Focus | Tools | Outcome |
-|---|---|---|---|
-| [Data Engineering Journey](./Data%20Engineering%20Journey) | Data engineering portfolio spanning ETL, streaming, analytics engineering, and cloud workflows | Python, SQL, Bash, Kafka, Spark, PostgreSQL, MongoDB, Airflow, dbt | Demonstrates progression from core data skills to end-to-end pipeline design across multiple production-style projects |
-| [IBM RAG and Agentic AI Capstone Project](./IBM%20RAG%20and%20Agentic%20AI%20Capstone%20Project) | Retrieval-augmented generation and agentic AI workflows in a production-oriented capstone | Python, LLMs, RAG pipeline design, agent frameworks | Delivers a modern AI portfolio project focused on enterprise-style knowledge retrieval and agent orchestration |
-| [Job Fit Advisor](./Job%20Fit%20Advisor) | Multi-agent CV-to-job fit ranking with a safety-focused tool harness | Python, Google ADK, FastAPI, Next.js, Qdrant, Grafana | Achieved 0.97 pairwise ranking accuracy and blocked 18 of 18 attacks, with human approval enforced in code |
-| [Stock Volatility Forecasting In Vietnam](./Stock%20Volatility%20Forecasting%20In%20Vietnam) | ETL, time-series forecasting, and API development | Python, Pandas, SQLite, GARCH, FastAPI | Built a workflow that collects market data, trains a forecasting model, and serves predictions |
-| [Digital Rights Management](./Digital%20Rights%20Management) | BI reporting and usage tracking | SQL, MySQL, Power BI / BI dashboarding | Built reporting to monitor DRM key usage and support forecasting and budgeting |
+## Currently exploring: AI and agents
 
-## Project categories
+| Project | What it is | Stack |
+|---|---|---|
+| [Job Fit Advisor](./Job%20Fit%20Advisor) | A multi-agent app that ranks job postings against a CV, quoting evidence for every claim. A six-step tool harness enforces human approval in code. Reached 0.97 pairwise ranking accuracy on a synthetic test set. | Google ADK, FastAPI, Next.js, Qdrant |
+| [IBM RAG and Agentic AI Capstone](./IBM%20RAG%20and%20Agentic%20AI%20Capstone%20Project) | Retrieval-augmented generation and agent workflows, from a capstone course. | Python, LLMs, RAG |
 
-### Machine learning
-- Classification and predictive modeling
-- Feature engineering and model comparison
-- Model interpretation and decision support
+## Data engineering
 
-### Analytics and experimentation
-- Exploratory data analysis
-- Diagnostic analysis
-- A/B testing and hypothesis testing
+| Project | What it is | Stack |
+|---|---|---|
+| [Data Engineering Journey](./Data%20Engineering%20Journey) | A learning path through ETL, streaming, analytics engineering, and orchestration, with hands-on pipelines. | Kafka, Spark, Airflow, dbt, PostgreSQL, MongoDB |
 
-### Forecasting and data products
-- Time-series modeling
-- ETL pipelines
-- API-oriented analytics workflows
+## Forecasting and data products
 
-### Business intelligence
-- SQL-based data extraction
-- Dashboard design
-- Operational reporting
+| Project | What it is | Stack |
+|---|---|---|
+| [Stock Volatility Forecasting in Vietnam](./Stock%20Volatility%20Forecasting%20In%20Vietnam) | Collects market data, trains a volatility model, and serves predictions through an API. | Pandas, SQLite, GARCH, FastAPI |
+| [Digital Rights Management](./Digital%20Rights%20Management) | A BI dashboard tracking DRM key usage, for forecasting and budgeting. | SQL, MySQL, Power BI |
 
-## Repository structure
+## Analytics and experimentation
 
-- `Data Engineering Journey/` — featured overview of a separate repository focused on ETL, streaming, analytics engineering, and cloud data pipelines
-- `IBM RAG and Agentic AI Capstone Project/` — featured overview of an IBM capstone project repository focused on RAG and agentic AI system design
-- `Job Fit Advisor/` — featured overview of a separate repository for a multi-agent job-fit advisor built with Google ADK
-- `Stock Volatility Forecasting In Vietnam/` — volatility forecasting workflow and supporting Python modules
-- `AB Testing Advertising Campaign/` — experiment analysis notebook and documentation
-- `Digital Rights Management/` — BI dashboard assets and supporting project files
-- `Titanic Survival Prediction/`, `Fraud Detection/`, `Recipe_Site_Traffic_Prediction/`, `Shop_the_Look_Recommender/` and more — additional foundational and exploratory portfolio work
+| Project | What it is | Stack |
+|---|---|---|
+| [A/B Testing: Advertising Campaign](./AB%20Testing%20Advertising%20Campaign) | Hypothesis testing on an ad campaign experiment. | Python, statistics |
+| [BCG Virtual Internship](./BCG%20Virtual%20Internship) | Exploratory analysis of client and pricing data from a virtual internship. | Pandas, Jupyter |
+| [Recipe Site Traffic Prediction](./Recipe_Site_Traffic_Prediction) | Predicting which recipes drive high traffic, with a written report and a presentation. | scikit-learn |
 
-## Core tools used across projects
+## Machine learning
 
-`Python` `Pandas` `scikit-learn` `SQL` `SQLite` `MySQL` `PostgreSQL` `FastAPI` `Google ADK` `Kafka` `Spark` `dbt` `Airflow` `MongoDB` `Power BI` `Data Visualization` `Hypothesis Testing` `Time-Series Forecasting`
+| Project | What it is | Stack |
+|---|---|---|
+| [Fraud Detection](./Fraud%20Detection) | Exploring the PaySim mobile-money fraud dataset. | Pandas, scikit-learn |
+| [Over/Under-Sampling Learning](./Over-Under-Sampling-Learning) | Notes and notebooks on handling class imbalance, including random oversampling and SMOTE. | imbalanced-learn |
+| [Shop the Look Recommender](./Shop_the_Look_Recommender) | A recommender system experiment. | Python |
+| [Titanic Survival Prediction](./Titanic%20Survival%20Prediction) | The classic first classification project, with EDA and modelling. | scikit-learn |
 
-## What recruiters and hiring managers can expect
+## Bots and automation
 
-- A portfolio built around real analytical workflows, not just isolated models
-- Projects that connect technical execution with measurable business questions
-- Clear evidence of curiosity across multiple data domains and problem types
+| Project | What it is | Stack |
+|---|---|---|
+| [Discord Bot: Job Scraping](./Discord%20Bot%20Job%20Scraping) | A Discord bot that scrapes job listings into a small lakehouse and warehouse. | Python, discord.py |
+| [Discord Bot: Sample](./Discord%20Bot%20Sample) | A minimal starter bot. | Python, discord.py |
+
+## Notes on this repo
+
+- Each folder is self-contained. Look for its `README.md` or `description.md`.
+- Projects marked "featured overview" are short pages that link to their own repositories.
+- Data files are small samples or public datasets. Secrets are never committed, and `.env_template` files show the variables each bot needs.
 
 ## Contact
 
-If you are hiring for data science, machine learning, analytics, or BI roles, feel free to reach out:
-
-- Email: `haison19952013@gmail.com`
 - GitHub: [haison19952013](https://github.com/haison19952013)
 
 ## License
 
-This repository is licensed under the [GNU General Public License v3.0](./LICENSE).
+[GNU General Public License v3.0](./LICENSE)

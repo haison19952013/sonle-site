@@ -1,6 +1,4 @@
-Here’s a professional, portfolio-ready version of your README content, rewritten for clarity and polish, while still crediting the original source:
-
----
+# Fraud Detection
 
 ## 📊 Dataset Overview: PaySim – Mobile Money Fraud Simulation
 
