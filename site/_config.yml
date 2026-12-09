@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Son Hai Le"
 title_separator          : "-"
 name                     : &name "Son Hai Le"
@@ -22,7 +22,7 @@ repository               : "haison19952013/portfolio"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : # filename in /images/, e.g. "me.jpg"; left blank on purpose
+  avatar           : "avatar.jpg"
   name             : "Son Hai Le"
   pronouns         : # example: "she/her"
   bio              : "Engineering developer working on machine learning and agentic AI."
