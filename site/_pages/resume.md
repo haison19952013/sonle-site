@@ -10,8 +10,7 @@ redirect_from:
 
 {% include base_path %}
 
-Experience
-======
+## Experience
 
 * **Engineering Developer, Akselos** (Jul 2025 – Present)
   * *AI Agent PoC, Structural Performance Management (SPM) Platform*
@@ -50,15 +49,13 @@ Experience
 * **Mechanical Design Engineer, GE3F Co.Ltd** (Sep 2018 – Mar 2019)
   * Created 3D models and 2D manufacturing drawings for vision inspection automation systems.
 
-Education
-======
+## Education
 
 * Ph.D. Candidate in Aerospace Engineering (discontinued), Pusan National University, South Korea, 2021 – 2024
 * M.S. in Aerospace Engineering, Pusan National University, South Korea, 2019 – 2021
 * B.Eng. in Aerospace Engineering, Ho Chi Minh City University of Technology, Vietnam, 2013 – 2017
 
-Skills
-======
+## Skills
 
 * **Programming:** Python, SQL, MATLAB
 * **Machine learning and data science:** XGBoost, ensemble learning, Bayesian optimization, autoregressive neural networks, mixture density networks, physics-informed ML, agentic AI development (Google ADK)
@@ -66,8 +63,7 @@ Skills
 * **Core competencies:** exploratory data analysis, numerical simulation, research publication, technical documentation, cross-functional collaboration
 * **Languages:** English (proficient), Vietnamese (native)
 
-Certifications
-======
+## Certifications
 
 * RAG and Agentic AI Professional Certificate, IBM (2026)
 * Data Engineer, UniGap Institute (2025)
