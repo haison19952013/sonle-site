@@ -9,7 +9,7 @@ redirect_from:
 
 I am an engineering developer who builds machine learning models and LLM-based agent systems for engineering problems. My background is in aerospace engineering and applied machine learning: I spent several years in research on surrogate modeling, reduced-basis methods and physics-informed learning, and I now work on agentic AI and data science in industry.
 
-In my free time I explore data engineering and AI agents through side projects. A selection is below, and the full list is on the [portfolio]({{ site.baseurl }}/portfolio/) page. My [CV]({{ site.baseurl }}/cv/) has the details of my work and education.
+In my free time I explore data engineering and AI agents through side projects. A selection is below, and the full list is on the [portfolio]({{ site.baseurl }}/portfolio/) page. My [resume]({{ site.baseurl }}/resume/) has the details of my work and education, and the [blog]({{ site.baseurl }}/blog/) has write-ups of some of the projects.
 
 Featured projects
 ======

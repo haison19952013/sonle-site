@@ -1,7 +1,13 @@
 # The order of the links in the header of the website.
 main:
+  - title: "Home"
+    url: /
+
+  - title: "Resume"
+    url: /resume/
+
   - title: "Portfolio"
     url: /portfolio/
 
-  - title: "CV"
-    url: /cv/
+  - title: "Blog Posts"
+    url: /blog/
