@@ -21,45 +21,45 @@ A collection of side projects where I explore data science, machine learning, da
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Job Fit Advisor](./Job%20Fit%20Advisor) | A multi-agent app that ranks job postings against a CV, quoting evidence for every claim. A six-step tool harness enforces human approval in code. Reached 0.97 pairwise ranking accuracy on a synthetic test set. | Google ADK, FastAPI, Next.js, Qdrant |
-| [IBM RAG and Agentic AI Capstone](./IBM%20RAG%20and%20Agentic%20AI%20Capstone%20Project) | Retrieval-augmented generation and agent workflows, from a capstone course. | Python, LLMs, RAG |
+| [Job Fit Advisor](./job-fit-advisor) | A multi-agent app that ranks job postings against a CV, quoting evidence for every claim. A six-step tool harness enforces human approval in code. Reached 0.97 pairwise ranking accuracy on a synthetic test set. | Google ADK, FastAPI, Next.js, Qdrant |
+| [IBM RAG and Agentic AI Capstone](./ibm-rag-agentic-ai-capstone) | Retrieval-augmented generation and agent workflows, from a capstone course. | Python, LLMs, RAG |
 
 ## Data engineering
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Data Engineering Journey](./Data%20Engineering%20Journey) | A learning path through ETL, streaming, analytics engineering, and orchestration, with hands-on pipelines. | Kafka, Spark, Airflow, dbt, PostgreSQL, MongoDB |
+| [Data Engineering Journey](./data-engineering-journey) | A learning path through ETL, streaming, analytics engineering, and orchestration, with hands-on pipelines. | Kafka, Spark, Airflow, dbt, PostgreSQL, MongoDB |
 
 ## Forecasting and data products
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Stock Volatility Forecasting in Vietnam](./Stock%20Volatility%20Forecasting%20In%20Vietnam) | Collects market data, trains a volatility model, and serves predictions through an API. | Pandas, SQLite, GARCH, FastAPI |
-| [Digital Rights Management](./Digital%20Rights%20Management) | A BI dashboard tracking DRM key usage, for forecasting and budgeting. | SQL, MySQL, Power BI |
+| [Stock Volatility Forecasting in Vietnam](./stock-volatility-forecasting-vietnam) | Collects market data, trains a volatility model, and serves predictions through an API. | Pandas, SQLite, GARCH, FastAPI |
+| [Digital Rights Management](./digital-rights-management) | A BI dashboard tracking DRM key usage, for forecasting and budgeting. | SQL, MySQL, Power BI |
 
 ## Analytics and experimentation
 
 | Project | What it is | Stack |
 |---|---|---|
-| [A/B Testing: Advertising Campaign](./AB%20Testing%20Advertising%20Campaign) | Hypothesis testing on an ad campaign experiment. | Python, statistics |
-| [BCG Virtual Internship](./BCG%20Virtual%20Internship) | Exploratory analysis of client and pricing data from a virtual internship. | Pandas, Jupyter |
-| [Recipe Site Traffic Prediction](./Recipe_Site_Traffic_Prediction) | Predicting which recipes drive high traffic, with a written report and a presentation. | scikit-learn |
+| [A/B Testing: Advertising Campaign](./ab-testing-advertising-campaign) | Hypothesis testing on an ad campaign experiment. | Python, statistics |
+| [BCG Virtual Internship](./bcg-virtual-internship) | Exploratory analysis of client and pricing data from a virtual internship. | Pandas, Jupyter |
+| [Recipe Site Traffic Prediction](./recipe-site-traffic-prediction) | Predicting which recipes drive high traffic, with a written report and a presentation. | scikit-learn |
 
 ## Machine learning
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Fraud Detection](./Fraud%20Detection) | Exploring the PaySim mobile-money fraud dataset. | Pandas, scikit-learn |
-| [Over/Under-Sampling Learning](./Over-Under-Sampling-Learning) | Notes and notebooks on handling class imbalance, including random oversampling and SMOTE. | imbalanced-learn |
-| [Shop the Look Recommender](./Shop_the_Look_Recommender) | A recommender system experiment. | Python |
-| [Titanic Survival Prediction](./Titanic%20Survival%20Prediction) | The classic first classification project, with EDA and modelling. | scikit-learn |
+| [Fraud Detection](./fraud-detection) | Exploring the PaySim mobile-money fraud dataset. | Pandas, scikit-learn |
+| [Over/Under-Sampling Learning](./over-under-sampling-learning) | Notes and notebooks on handling class imbalance, including random oversampling and SMOTE. | imbalanced-learn |
+| [Shop the Look Recommender](./shop-the-look-recommender) | A recommender system experiment. | Python |
+| [Titanic Survival Prediction](./titanic-survival-prediction) | The classic first classification project, with EDA and modelling. | scikit-learn |
 
 ## Bots and automation
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Discord Bot: Job Scraping](./Discord%20Bot%20Job%20Scraping) | A Discord bot that scrapes job listings into a small lakehouse and warehouse. | Python, discord.py |
-| [Discord Bot: Sample](./Discord%20Bot%20Sample) | A minimal starter bot. | Python, discord.py |
+| [Discord Bot: Job Scraping](./discord-bot-job-scraping) | A Discord bot that scrapes job listings into a small lakehouse and warehouse. | Python, discord.py |
+| [Discord Bot: Sample](./discord-bot-sample) | A minimal starter bot. | Python, discord.py |
 
 ## Notes on this repo
 
