@@ -12,7 +12,7 @@ site_theme               : "air" # The available themes options are "default", "
 title                    : "Son Hai Le"
 title_separator          : "-"
 name                     : &name "Son Hai Le"
-description              : &description "Son Hai Le: machine learning and agentic AI engineer. Resume, featured projects and side projects."
+description              : &description "Son Hai Le: data science and machine learning. Resume, featured projects and side projects."
 url                      : https://haison19952013.github.io
 baseurl                  : "/sonle-site"
 repository               : "haison19952013/sonle-site"
@@ -25,7 +25,7 @@ author:
   avatar           : "avatar.jpg"
   name             : "Son Hai Le"
   pronouns         : # example: "she/her"
-  bio              : "Engineering developer working on machine learning and agentic AI."
+  bio              : "Engineering developer working on data science and machine learning."
   location         : "Ho Chi Minh City, Vietnam"
   employer         : "Akselos"
   uri              : # URL

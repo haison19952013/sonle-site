@@ -14,46 +14,59 @@ tags:
   - bosch-production-line
 ---
 
-This part sets up the evaluation: which metrics to trust, how to split the data, and what three simple baselines score. The scores are low, and I think that is the honest result.
+Before improving a model, I need a way to measure it that can't flatter me. This article chooses the metrics, splits the data by time, and scores three simple baselines. The scores are low, and I think that is the honest result.
 
 ## Why not ROC-AUC
 
-Before touching the real data I ran a small experiment on synthetic data. I used the same model and the same signal, and changed only how rare the failures are.
+ROC-AUC is a common default for this kind of problem. It is the chance that the model ranks a random failure above a random passing part, so 0.5 is guessing and 1 is perfect. To see how it behaves when failures are rare, I ran a small experiment on synthetic data. The model and the signal stayed the same, and only the failure rate changed.
 
 ![ROC-AUC stays flat at about 0.87 as failures get rarer, while PR-AUC falls from 0.87 to 0.09 and MCC from 0.57 to 0.15]({{ '/images/bosch/week2_prevalence.png' | relative_url }})
 
-ROC-AUC stayed at about 0.87 from 50% prevalence down to 0.6%. PR-AUC fell from 0.867 to 0.092, and MCC from 0.57 to 0.15. At 0.6%, the best-MCC threshold has an accuracy of 0.991, which is lower than the 0.994 you get by calling every part a pass.
+As the failure rate (called prevalence in the chart) dropped from 50% to 0.6%, ROC-AUC stayed at about 0.87. The other two metrics fell sharply: PR-AUC from 0.867 to 0.092, and MCC from 0.57 to 0.15.
 
-ROC-AUC counts false alarms as a share of the huge number of passes, so it can look fine while an inspector drowns in them. The headline metrics are therefore PR-AUC, MCC at a threshold chosen on validation, recall at a fixed alert rate and expected cost, always with the prevalence beside them.
+The reason is what ROC-AUC counts. It measures false alarms as a share of all passing parts, and that group is huge. The score can look fine while an inspector drowns in false alarms.
+
+So I report these instead, always next to the failure rate:
+
+- **PR-AUC:** how many flagged parts are real failures, averaged over the ranked list. Guessing scores about the failure rate itself.
+- **MCC:** the quality of the final yes/no decision, from 0 (guessing) to 1 (perfect). Its threshold is chosen on validation data.
+- **Recall at 1% alerts:** the share of failures caught when only the riskiest 1% of parts can be inspected.
+- **Cost:** false alarms and missed failures weighed against each other, compared with flagging nothing.
 
 ## A split by time, and a surprise
 
-I ordered parts by their first timestamp: the earliest 60% train, the next 20% validation, the last 20% test.
+I ordered the parts by their first timestamp. The earliest 60% are for training, the next 20% for validation and the last 20% for testing.
 
-The failure rate is not stable. Across 20 equal-size time bins it ranges from 0.23% to 1.04%, with no clear trend. Validation has a prevalence of 0.308% and test has 0.407%. So PR-AUC can't be compared between the two, and a threshold tuned on one period meets a different failure rate in the next.
+This ordering showed that the failure rate is not stable. Across 20 equal-size time periods it ranges from 0.23% to 1.04%, with no clear trend. It is 0.308% in the validation period and 0.407% in the test period. Because PR-AUC depends on the failure rate, scores from the two periods can't be compared directly, and a threshold tuned on one period may not suit the next.
 
-I trained on the training period of the 10% sample (75,325 parts, 5,185 failures) and scored on the full, unsampled validation and test sets.
+The models trained on the 10% sample from part 1, limited to the training period (75,325 parts, 5,185 failures). All scores come from the full validation and test periods.
 
 ## Three baselines
 
-Test results, 236,616 parts, prevalence 0.407%:
+The baselines go from no information to all of it:
+
+- **Majority** predicts "pass" for every part.
+- **Logistic regression** sees only how many measurements each part has at each station. These station counts describe the part's route, not its measured values.
+- **XGBoost**, with default settings, sees all 968 numeric measurements.
+
+Results on the test period (236,616 parts, failure rate 0.407%):
 
 | Model | PR-AUC | MCC | Recall at 1% alerts | Cost vs flagging nothing |
 |---|---|---|---|---|
-| Majority (all pass) | 0.0041 | 0 | n/a | 100% |
-| Logistic on station counts | 0.0166 | 0.079 | 11.6% | 90.9% |
-| Default XGBoost, 968 features | 0.0120 | 0.063 | 10.1% | 94.5% |
+| Majority | 0.0041 | 0 | n/a | 100% |
+| Logistic regression on station counts | 0.0166 | 0.079 | 11.6% | 90.9% |
+| XGBoost on 968 measurements | 0.0120 | 0.063 | 10.1% | 94.5% |
 
-MCC uses the threshold chosen on validation. The cost assumes 10 per false alarm and 500 per missed failure. Bosch publishes no costs, so I borrowed them from the Scania truck challenge, and a different ratio could change which model looks cheapest.
+The cost assumes 10 per false alarm and 500 per missed failure. Bosch publishes no costs, so I borrowed these from the [Scania truck challenge](https://people.dsv.su.se/~isak-kar/IDA2016Challenge.txt). A different ratio could change which model looks cheapest.
 
-The logistic model's PR-AUC is about 4 times that of a random scorer, which equals the prevalence (0.0041). It is still a small number, and every score fell from validation to test.
-
-I can't say the logistic model beats XGBoost. It is one run, the feature sets differ, and there are only 964 test failures, so a gap of 0.0046 in PR-AUC may be noise.
+The logistic model's PR-AUC is about 4 times what guessing would score, which is still low. It also looks better than XGBoost, but I can't claim that. The two models use different features, each ran once, and with only 964 failures in the test period a gap of 0.0046 may be noise.
 
 ## A trap in the metrics
 
-A model that gives every part the same score showed a recall of 1.45% at 1% alerts. That was row order, not skill: with all scores tied, the "top 1%" is just whichever rows come first. The report now shows `n/a` for a model that has no ranking.
+A model that gives every part the same score has learned nothing, yet mine first showed a recall of 1.45% at 1% alerts. When all scores are tied, the "riskiest 1%" is just whichever rows come first in the file. The report now shows `n/a` for any model that doesn't rank the parts.
 
 ## Next
 
 Part 3 adds features for each station and for timing, and finds out what the models are really using.
+
+**Details on GitHub:** [baseline results](https://github.com/haison19952013/bosch-production-line-performance/blob/main/docs/results/baselines.md), [failure-rate experiment](https://github.com/haison19952013/bosch-production-line-performance/blob/main/docs/results/prevalence_experiment.md).
