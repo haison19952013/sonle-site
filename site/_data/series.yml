@@ -1,0 +1,15 @@
+# Blog series, in the order they appear on the blog page.
+# A post joins a series with `series: <id>` and `part: <number>` in its front matter.
+# A series without posts is not shown.
+
+- id: bosch
+  title: "Bosch: predicting failures on a production line"
+  description: "Finding the 0.6% of parts that fail final inspection, from sparse, anonymized station data."
+
+- id: backblaze
+  title: "Backblaze: predicting hard drive failures"
+  description: "Predicting which drives in a large fleet will fail within 30 days, and running it as a daily pipeline."
+
+- id: sensors
+  title: "Sensors: failure prediction and anomaly detection"
+  description: "Warning before a machine fails, from sensor streams and under a limited alert budget."
