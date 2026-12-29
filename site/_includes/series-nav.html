@@ -1,0 +1,12 @@
+{% assign series_info = site.data.series | where: "id", page.series | first %}
+{% assign series_posts = site.posts | where: "series", page.series | sort: "part" %}
+{% if series_info and series_posts.size > 1 %}
+<nav aria-label="Posts in this series" style="border-left: 3px solid var(--global-border-color); padding-left: 1em; margin-bottom: 2em; font-size: 0.85em;">
+  <strong>{{ series_info.title }}</strong>
+  <ol style="margin: 0.5em 0 0;">
+    {% for item in series_posts %}
+    <li value="{{ item.part }}">{% if item.url == page.url %}{{ item.short_title }} (this post){% else %}<a href="{{ item.url | relative_url }}">{{ item.short_title }}</a>{% endif %}</li>
+    {% endfor %}
+  </ol>
+</nav>
+{% endif %}
