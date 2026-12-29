@@ -45,7 +45,7 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
-        {% if page.series %}{% include series-nav.html %}{% endif %}
+        {% if page.series %}{% include series-nav.html %}{% endif %}{% if page.collection == 'posts' %}{% include blogposting-schema.html %}{% endif %}
         {{ content }}
 
         {% include /components/citations.html

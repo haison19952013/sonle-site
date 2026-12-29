@@ -1,0 +1,17 @@
+{% comment %} Describes a blog post to search engines (https://schema.org/BlogPosting). {% endcomment %}
+{% assign schema_url = site.url | append: site.baseurl %}
+{% assign schema_series = site.data.series | where: "id", page.series | first %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.excerpt | strip_html | strip_newlines | strip | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "url": {{ page.url | prepend: schema_url | jsonify }},
+  "mainEntityOfPage": {{ page.url | prepend: schema_url | jsonify }},
+  {% if page.series and schema_series %}"isPartOf": { "@type": "CreativeWorkSeries", "name": {{ schema_series.title | jsonify }} },
+  "position": {{ page.part | jsonify }},
+  {% endif %}"author": { "@type": "Person", "name": {{ site.name | jsonify }}, "url": {{ schema_url | append: "/" | jsonify }} }
+}
+</script>
